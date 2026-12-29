@@ -1,1 +1,1 @@
-# A Fork Of EZiER OS, but not abandioned.
+# A Fork Of EZiER OS, but Not Abandoned.
